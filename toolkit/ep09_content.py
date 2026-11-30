@@ -1,0 +1,55 @@
+# Ep09: EPF Q3 income slowed (facts from advisorx.my blog post, 23 Nov 2026).
+EN = {
+  "voice": "en-US-AndrewMultilingualNeural", "rate": "+12%",
+  "lines": [
+    [("EPF's income just slowed.", "E P F's income just slowed."), ("Should you stop your top-ups?",)],
+    [("Third quarter income: RM25.82 billion.", "Third quarter income was twenty-five point eight two billion ringgit."),
+     ("That's about RM4 billion less than the quarter before.", "That's about four billion ringgit less than the quarter before.")],
+    [("But nine-month income was RM83.32 billion, up 30% from a year earlier.", "But nine month income was eighty-three point three two billion ringgit, up thirty percent from a year earlier."),
+     ("And the dividend is set once a year, on the full year's income.", "And the dividend is set once a year, on the full year's income.")],
+    [("Here's the catch most people miss.",),
+     ("Your money earns dividends only for the time it is in EPF.", "Your money earns dividends only for the time it is in E P F.")],
+    [("So waiting to see the result usually means earning less, not more.",),
+     ("And no, nobody can promise this year's dividend.",)],
+    [("Is your retirement plan ready for a lower dividend?",),
+     ("Comment \"DIVIDEND\" for the checklist.", "Comment dividend, for the checklist."),
+     ("Follow @advisorx.my", "Follow Advisor X dot my.")],
+  ],
+  "L": {
+    "pills": ["Wait!", "The headline", "The full picture", "The catch", "The cost of waiting", ""],
+    "hook": "EPF income slowed. Stop topping up?", "chat": "\"Stop top-ups until things settle!\"", "group": "Office WhatsApp group",
+    "q2": "Q2 2026", "q3": "Q3 2026", "q3v": "RM25.82b", "q2v": "Higher", "gap": "About RM4 billion lower", "star": "As reported by The Star",
+    "y25": "9M 2025", "y26": "9M 2026", "y25v": "RM63.99b", "y26v": "RM83.32b", "up": "+30%",
+    "once": "Dividend: declared once a year", "once_sub": "usually around Feb or March, on full-year income",
+    "catch": "Most people miss this!", "time": "Time in EPF = dividend earned", "early": "Money added earlier", "early_sub": "earns for more of the year",
+    "late": "Money added in December", "late_sub": "earns for less of the year",
+    "wait": "\"I'll wait for the announcement\"", "less": "Usually earns LESS", "nopromise": "No one can promise the 2026 dividend",
+    "q": "Ready for a lower dividend?", "cta": "Comment \"DIVIDEND\"", "cta_sub": "Get the 5-step checklist", "follow": "Follow @advisorx.my",
+    "disclaimer": "General information only, not financial advice.|Source: advisorx.my (23 Nov 2026), citing EPF results|of 16 Nov 2026 and The Star.",
+    "cover1": "STOP?", "cover2": "EPF income slowed. Should you stop topping up?", "cover_ban": "Most people miss this",
+  },
+}
+
+BM = {
+  "lines": [
+    [("Pendapatan KWSP baru perlahan.",), ("Patut ke anda berhenti tambah simpanan?",)],
+    [("Pendapatan suku ketiga: RM25.82 bilion.",), ("Kira-kira RM4 bilion kurang daripada suku sebelumnya.",)],
+    [("Tapi pendapatan 9 bulan RM83.32 bilion, naik 30% berbanding setahun lalu.",),
+     ("Dividen pula ditetapkan setahun sekali, ikut pendapatan setahun penuh.",)],
+    [("Ini perkara yang ramai terlepas pandang.",), ("Wang anda dapat dividen hanya untuk tempoh ia berada dalam KWSP.",)],
+    [("Jadi tunggu keputusan biasanya bermakna dapat kurang, bukan lebih.",), ("Dan tiada siapa boleh jamin dividen tahun ini.",)],
+    [("Pelan persaraan anda sedia untuk dividen lebih rendah?",), ("Komen \"DIVIDEND\" untuk senarai semak.",), ("Follow @advisorx.my",)],
+  ],
+  "L": {
+    "pills": ["Tunggu!", "Tajuk berita", "Gambaran penuh", "Hakikatnya", "Kos menunggu", ""],
+    "hook": "Pendapatan KWSP perlahan. Stop top up?", "chat": "\"Stop top up dulu sampai keadaan reda!\"", "group": "Group WhatsApp pejabat",
+    "q2": "S2 2026", "q3": "S3 2026", "q3v": "RM25.82b", "q2v": "Lebih tinggi", "gap": "Kira-kira RM4 bilion kurang", "star": "Seperti dilaporkan The Star",
+    "y25": "9B 2025", "y26": "9B 2026", "y25v": "RM63.99b", "y26v": "RM83.32b", "up": "+30%",
+    "once": "Dividen: diumumkan setahun sekali", "once_sub": "biasanya sekitar Feb atau Mac, ikut pendapatan setahun penuh",
+    "catch": "Ramai terlepas pandang!", "time": "Tempoh dalam KWSP = dividen", "early": "Wang ditambah awal", "early_sub": "dapat dividen lebih lama",
+    "late": "Wang ditambah Disember", "late_sub": "dapat dividen lebih singkat",
+    "wait": "\"Saya tunggu pengumuman dulu\"", "less": "Biasanya dapat KURANG", "nopromise": "Tiada siapa boleh jamin dividen 2026",
+    "q": "Sedia untuk dividen lebih rendah?", "cta": "Komen \"DIVIDEND\"", "cta_sub": "Dapatkan senarai semak 5 langkah", "follow": "Follow @advisorx.my",
+    "disclaimer": "Maklumat am sahaja, bukan nasihat kewangan.|Sumber: advisorx.my (23 Nov 2026), memetik keputusan|KWSP 16 Nov 2026 dan The Star.",
+  },
+}

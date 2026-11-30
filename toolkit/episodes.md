@@ -7,3 +7,4 @@
 | 03 | https://advisorx.my/my-nominee-is-my-young-child-will-they-receive-my-insurance-money/ (ZH: https://advisorx.my/nominee-young-child-insurance-chinese/) | Sat 31 Oct 2026 |
 | 04 | https://advisorx.my/epf-nomination-vs-will-what-really-happens-to-your-savings-and-what-is-i-legasi/ (EN + BM, made outside the weekly task) | Fri 6 Nov 2026 |
 | 05 | https://advisorx.my/unclaimed-money-malaysia-rm14-billion-egumis/ (made 6 Nov; hook "Over RM14 billion is sitting unclaimed in Malaysia"; angle: late parent's money, families must prove legal entitlement; keyword CLAIM; files tiktok/ep05/) | Fri 13 Nov 2026 |
+| 09 | https://advisorx.my/epf-income-slowed-will-my-dividend-drop/ (made 30 Nov; hook "EPF's income just slowed. Should you stop your top-ups?"; angle: waiting for the dividend announcement usually means earning less; keyword DIVIDEND; files tiktok/ep09/) | Fri 4 Dec 2026 |
