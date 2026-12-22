@@ -6,14 +6,14 @@ from art import INK, NAVY, GOLD, WHITE
 
 W, H = 1080, 1800
 T = {
- "en": dict(kicker="Before you put money in PRS", title="PRS Checklist",
-   steps=[("Work out your real tax saving", "RM3,000 x your marginal tax rate. Not the full RM3,000."),
-          ("List other reliefs first", "Such as SSPN and medical insurance. Compare their liquidity terms with PRS."),
-          ("Read the fund fact sheet", "Check its 5 and 10 year return against its expense ratio."),
+ "en": dict(kicker="Before you put RM3,000 into PRS", title="PRS Checklist",
+   steps=[("Work out your real tax saving", "Multiply RM3,000 by your marginal tax rate. Do not assume the full amount comes back."),
+          ("Compare other reliefs first", "List unclaimed reliefs such as SSPN and medical insurance, and compare their liquidity."),
+          ("Read the fund fact sheet", "Check the 5 and 10 year return against the expense ratio, not the brochure."),
           ("Confirm your liquidity needs", "Think 10 to 25 years ahead before locking money in Sub-Account A."),
-          ("See how PRS fits your plan", "Review it with your EPF and other retirement assets, not as a once-a-year tax move.")],
-   cta="Personalised PRS review: advisorx.my",
-   disc="General information only, not financial advice. Check your own tax rate.|Source: advisorx.my, 31 July 2026."),
+          ("Fit PRS into your whole plan", "Review it alongside EPF and other retirement assets, not as a once-a-year tax decision.")],
+   cta="Personalised review: advisorx.my",
+   disc="General information only, not financial advice. Your tax rate and fund terms differ.|Source: advisorx.my, 31 July 2026."),
 }
 for L, t in T.items():
     bg = Image.new("RGBA", (W, H), (255, 249, 238, 255)); d = ImageDraw.Draw(bg)

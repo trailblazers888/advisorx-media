@@ -17,12 +17,12 @@ def stroke_text(txt, size, fill, stroke=(20, 20, 30), sw=14, width=1000):
 import ep12_content as p2_content
 for L in ("en",):
     LL = getattr(p2_content, L.upper())["L"]; t2, ban = LL["cover2"], LL["cover_ban"]
-    bg = art.stars_bg(1080, 1920, (40, 20, 40), (14, 27, 44), n=40); d = ImageDraw.Draw(bg, "RGBA")
+    bg = art.stars_bg(1080, 1920, (20, 40, 40), (14, 27, 44), n=40); d = ImageDraw.Draw(bg, "RGBA")
     for r, a in ((700, 40), (520, 55), (360, 70)): d.ellipse([540 - r, 1000 - r, 540 + r, 1000 + r], fill=(232, 76, 61, a))
     a1 = stroke_text(LL["cover1"], 170, GOLD, width=1040); bg.alpha_composite(a1, ((1080 - a1.width) // 2, 130))
     a2 = stroke_text(t2, 92 if L == "en" else 120, WHITE, width=980 if L == "en" else 860); y2 = 130 + a1.height - 10; bg.alpha_composite(a2, ((1080 - a2.width) // 2, y2))
     ch = art.character("alex", "surprised", scale=1.55); bg.alpha_composite(ch, (540 - ch.width // 2, max(790, y2 + a2.height - 10)))
-    for n, x, y, s in (("doc", 70, 940, 200), ("xmark", 840, 920, 180), ("moneybag", 830, 1170, 180), ("question", 90, 1230, 130)):
+    for n, x, y, s in (("padlock", 70, 940, 200), ("moneybag", 840, 920, 180), ("check", 830, 1170, 180), ("question", 90, 1230, 130)):
         bg.alpha_composite(art.icon(n, s), (x, y))
     b = art.pill(ban, 60, RED, WHITE, padx=50, pady=22, outline=INK).rotate(-3, resample=Image.BICUBIC, expand=True)
     bg.alpha_composite(b, ((1080 - b.width) // 2, 1610))

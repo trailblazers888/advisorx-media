@@ -13,39 +13,38 @@ def row_card(icon_name, title, sub, w=940, fill=WHITE):
 S = []
 # 0 hook
 S.append(dict(bg=art.pastel_bg(W, H, PASTEL[1], 51), pill=L["pills"][0], els=[
-    E(big_card([(L["hook"], 80, INK, "Black")]), 540, 370, 0.0, "pop"),
-    CH("uncle", "happy", 320, 760, at(0, 0, .15), 0.7),
-    CH("mum", "happy", 770, 750, at(0, 0, .35), 0.66, phase=1.2),
-    E(big_card([(L["eg"], 46, INK, "Black"), (L["eg_sub"], 40, GREY, "Bold")], w=900, fill=(255, 240, 200)), 540, 1105, at(0, 0, .5), "pop"),
-    E(rot(art.pill(L["no"], 72, RED, WHITE, padx=50, pady=22), -8), 540, 910, at(0, 1, .0), "pop", pulse=at(0, 1, .5)),
+    E(big_card([(L["hook"], 74, INK, "Black")]), 540, 370, 0.0, "pop"),
+    CH("dad", "happy", 190, 690, at(0, 0, .3), 0.56),
+    CH("uncle", "happy", 540, 700, at(0, 0, .5), 0.54, phase=0.8),
+    CH("mum", "happy", 890, 690, at(0, 0, .7), 0.56, phase=1.6),
+    E(rot(art.pill(L["no"], 62, RED, WHITE, padx=44, pady=20), -6), 540, 975, at(0, 1, .6), "pop", pulse=at(0, 1, 1.0)),
+    E(big_card([(L["eg"], 44, INK, "Black")], w=900, fill=(255, 240, 200)), 540, 1190, at(0, 1, .2), "pop"),
 ]))
-# 1 relief is not rebate
+# 1 relief is not a rebate
 S.append(dict(bg=art.pastel_bg(W, H, PASTEL[4], 52), pill=L["pills"][1], els=[
-    E(art.pill(L["rel"], 70, NAVY, WHITE, padx=50, pady=22), 540, 400, at(1, 0, .1), "pop"),
-    CH("alex", "surprised", 300, 760, at(1, 0, .4), 0.62),
-    E(big_card([(L["r1"], 44, INK, "Black"), (L["r1v"], 66, RED, "Black")], w=600), 760, 560, at(1, 1, .3), "pop", pulse=at(1, 1, .6)),
-    E(big_card([(L["r2"], 44, INK, "Black"), (L["r2v"], 66, NAVY, "Black")], w=600), 760, 900, at(1, 2, .3), "pop", pulse=at(1, 2, .6)),
-    E(art.icon("moneybag", 200), 230, 1180, at(1, 1, .5), "pop"),
+    E(big_card([(L["rb"], 66, INK, "Black"), (L["rb_sub"], 40, GREY, "Bold")], w=940), 540, 380, at(1, 1, 0), "pop", pulse=at(1, 1, .6)),
+    E(art.icon("question", 190), 220, 840, at(1, 0, .3), "pop"),
+    CH("uncle", "worried", 640, 780, at(1, 0, .4), 0.66),
+    E(row_card("check", L["rb2"], L["rb_sub"].split(",")[0]), 540, 1130, at(1, 2, 0), "slide_b"),
 ]))
-# 2 fees
+# 2 real saving bars
 S.append(dict(bg=art.pastel_bg(W, H, PASTEL[2], 53), pill=L["pills"][2], els=[
-    E(big_card([(L["fee_t"], 50, INK, "Black"), (L["fee_v"], 150, RED, "Black"), (L["fee_sub"], 44, GREY, "Bold")], w=940), 540, 440, at(2, 1, .1), "pop", pulse=at(2, 1, .7)),
-    E(art.icon("moneybag", 230), 250, 1000, at(2, 0, .5), "pop"),
-    CH("uncle", "worried", 760, 980, at(2, 1, .5), 0.6),
+    E(big_card([(L["sv_t"], 52, INK, "Black")], w=940), 540, 360, at(2, 0, 0), "pop"),
+    E(bar(L["b1"], L["b1v"], 480, (255, 160, 140)), 300, 610, at(2, 0, .5), "slide_b", pulse=at(2, 0, .8)),
+    E(bar(L["b2"], L["b2v"], 220, (170, 215, 250)), 780, 870, at(2, 1, .2), "slide_b", pulse=at(2, 1, .6)),
 ]))
-# 3 lock
+# 3 fees
 S.append(dict(bg=art.pastel_bg(W, H, PASTEL[3], 54), pill=L["pills"][3], els=[
-    E(art.icon("padlock", 260), 540, 360, at(3, 0, .1), "pop"),
-    E(row_card("padlock", L["lock_a"], L["lock_a_sub"]), 540, 800, at(3, 1, 0), "slide_l", pulse=at(3, 1, .6)),
-    E(row_card("xmark", L["lock_b"], L["lock_b_sub"]), 540, 1050, at(3, 2, 0), "slide_r", pulse=at(3, 2, .6)),
+    CH("alex", "surprised", 300, 365, at(3, 0, .1), 0.62),
+    E(art.icon("moneybag", 260), 800, 420, at(3, 0, .3), "pop"),
+    E(big_card([(L["fee_t"], 50, INK, "Black"), (L["fee_v"], 130, RED, "Black"), (L["fee_sub"], 44, GREY, "Bold")], w=940), 540, 690, at(3, 1, .1), "pop", pulse=at(3, 1, .7)),
+    E(chip(L["fee2"], (255, 240, 200), size=44, w=940), 540, 1215, at(3, 1, .6), "slide_b"),
 ]))
-# 4 returns
+# 4 locked
 S.append(dict(bg=art.pastel_bg(W, H, PASTEL[0], 55), pill=L["pills"][4], els=[
-    E(big_card([(L["ret"], 62, INK, "Black")], w=940), 540, 360, at(4, 0, 0), "pop"),
-    CH("dad", "worried", 340, 720, at(4, 0, .5), 0.68, phase=.5),
-    E(art.icon("question", 170), 800, 660, at(4, 0, .6), "pop"),
-    E(chip(L["ret_sub"], (214, 245, 228), size=46, w=960), 540, 1060, at(4, 1, .0), "slide_l"),
-    E(chip(L["ret2"], (255, 226, 214), size=46, w=960), 540, 1210, at(4, 1, .5), "slide_r", pulse=at(4, 1, .8)),
+    E(art.icon("padlock", 260), 540, 400, at(4, 0, .1), "pop"),
+    E(big_card([(L["lock"], 68, INK, "Black"), (L["lock_sub"], 40, GREY, "Bold")], w=940), 540, 760, at(4, 1, 0), "pop"),
+    E(row_card("xmark", L["lockb"], L["lockb_sub"]), 540, 1080, at(4, 2, 0), "slide_r", pulse=at(4, 2, .6)),
 ]))
 # 5 CTA (dark) - Alex hosts
 S.append(dict(bg=art.stars_bg(W, H, (22, 38, 62), NAVY), pill=None, dark=True, els=[
